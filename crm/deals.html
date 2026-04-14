@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FlowCRM · Deals</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { font-family: 'Inter', sans-serif; }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-900 antialiased">
+
+<div class="flex h-screen overflow-hidden">
+  <!-- Sidebar (Same structure) -->
+  <aside class="w-64 bg-white border-r border-gray-200 flex flex-col flex-shrink-0">
+    <div class="p-6 flex items-center gap-3 border-b border-gray-100">
+      <div class="w-8 h-8 bg-indigo-600 rounded-lg flex items-center justify-center">
+        <i class="fas fa-users text-white text-sm"></i>
+      </div>
+      <span class="font-bold text-xl tracking-tight">FlowCRM</span>
+    </div>
+    
+    <nav class="flex-1 px-4 py-6 space-y-1">
+      <a href="index.html" class="flex items-center gap-3 px-3 py-2.5 text-sm font-medium rounded-lg text-gray-600 hover:bg-gray-100 transition">
+        <i class="fas fa-th-large w-5"></i> Dashboard
+      </a>
+      <a href="contacts.html" class="flex items-center gap-3 px-3 py-2.5 text-sm font-medium rounded-lg text-gray-600 hover:bg-gray-100 transition">
+        <i class="fas fa-address-book w-5"></i> Contacts
+      </a>
+      <a href="deals.html" class="flex items-center gap-3 px-3 py-2.5 text-sm font-medium rounded-lg bg-indigo-50 text-indigo-700">
+        <i class="fas fa-chart-pie w-5"></i> Deals
+      </a>
+      <a href="tasks.html" class="flex items-center gap-3 px-3 py-2.5 text-sm font-medium rounded-lg text-gray-600 hover:bg-gray-100 transition">
+        <i class="fas fa-tasks w-5"></i> Tasks
+      </a>
+      <a href="reports.html" class="flex items-center gap-3 px-3 py-2.5 text-sm font-medium rounded-lg text-gray-600 hover:bg-gray-100 transition">
+        <i class="fas fa-chart-line w-5"></i> Reports
+      </a>
+    </nav>
+
+    <div class="p-4 border-t border-gray-100">
+      <div class="flex items-center gap-3">
+        <img src="https://ui-avatars.com/api/?name=Alex+Chen&background=6366f1&color=fff&bold=true" alt="Avatar" class="w-10 h-10 rounded-full">
+        <div class="flex-1 min-w-0">
+          <p class="text-sm font-semibold truncate">Alex Chen</p>
+          <p class="text-xs text-gray-500 truncate">Sales Manager</p>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="flex-1 overflow-y-auto">
+    <header class="bg-white border-b border-gray-200 px-8 py-4 flex items-center justify-between">
+      <div>
+        <h1 class="text-2xl font-bold text-gray-800">Deals Pipeline</h1>
+        <p class="text-sm text-gray-500 mt-0.5">Track your sales opportunities</p>
+      </div>
+      <button class="px-4 py-2 bg-indigo-600 text-white rounded-lg text-sm font-medium hover:bg-indigo-700">
+        <i class="fas fa-plus mr-2"></i>New Deal
+      </button>
+    </header>
+
+    <div class="px-8 py-6">
+      <!-- Kanban Board Style -->
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-4">
+        <!-- Lead Column -->
+        <div class="bg-gray-100 rounded-lg p-4">
+          <h3 class="font-semibold text-gray-700 mb-3">Lead <span class="text-sm font-normal text-gray-500">(3)</span></h3>
+          <div class="space-y-2">
+            <div class="bg-white p-3 rounded-lg shadow-sm border border-gray-200">
+              <p class="font-medium text-sm">Nimbus Data</p>
+              <p class="text-xs text-gray-500 mt-1">$12,400</p>
+              <div class="flex items-center justify-between mt-2">
+                <span class="text-xs text-gray-400">2 days ago</span>
+                <i class="fas fa-chevron-right text-gray-400 text-xs"></i>
+              </div>
+            </div>
+            <div class="bg-white p-3 rounded-lg shadow-sm border border-gray-200">
+              <p class="font-medium text-sm">RetailFlow</p>
+              <p class="text-xs text-gray-500 mt-1">$8,200</p>
+              <div class="flex items-center justify-between mt-2">
+                <span class="text-xs text-gray-400">5 days ago</span>
+                <i class="fas fa-chevron-right text-gray-400 text-xs"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Qualified Column -->
+        <div class="bg-gray-100 rounded-lg p-4">
+          <h3 class="font-semibold text-gray-700 mb-3">Qualified <span class="text-sm font-normal text-gray-500">(2)</span></h3>
+          <div class="space-y-2">
+            <div class="bg-white p-3 rounded-lg shadow-sm border border-gray-200">
+              <p class="font-medium text-sm">TechMahindra</p>
+              <p class="text-xs text-gray-500 mt-1">$28,700</p>
+              <div class="flex items-center justify-between mt-2">
+                <span class="text-xs text-gray-400">Yesterday</span>
+                <i class="fas fa-chevron-right text-gray-400 text-xs"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Proposal Column -->
+        <div class="bg-gray-100 rounded-lg p-4">
+          <h3 class="font-semibold text-gray-700 mb-3">Proposal <span class="text-sm font-normal text-gray-500">(2)</span></h3>
+          <div class="space-y-2">
+            <div class="bg-white p-3 rounded-lg shadow-sm border border-gray-200">
+              <p class="font-medium text-sm">SecureTrust</p>
+              <p class="text-xs text-gray-500 mt-1">$41,200</p>
+              <div class="flex items-center justify-between mt-2">
+                <span class="text-xs text-gray-400">3 days ago</span>
+                <i class="fas fa-chevron-right text-gray-400 text-xs"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Negotiation Column -->
+        <div class="bg-gray-100 rounded-lg p-4">
+          <h3 class="font-semibold text-gray-700 mb-3">Negotiation <span class="text-sm font-normal text-gray-500">(1)</span></h3>
+          <div class="space-y-2">
+            <div class="bg-white p-3 rounded-lg shadow-sm border border-gray-200">
+              <p class="font-medium text-sm">Apex Innovations</p>
+              <p class="text-xs text-gray-500 mt-1">$18,900</p>
+              <div class="flex items-center justify-between mt-2">
+                <span class="text-xs text-gray-400">1 week ago</span>
+                <i class="fas fa-chevron-right text-gray-400 text-xs"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>
+</body>
+</html>
