@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FlowCRM · Dashboard</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { font-family: 'Inter', sans-serif; }
+    .stat-card { transition: all 0.2s ease; }
+    .stat-card:hover { transform: translateY(-2px); box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1); }
+    .active-link { background-color: #EEF2FF; color: #4F46E5; }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-900 antialiased">
+
+<div class="flex h-screen overflow-hidden">
+  <!-- Sidebar -->
+  <aside class="w-64 bg-white border-r border-gray-200 flex flex-col flex-shrink-0">
+    <div class="p-6 flex items-center gap-3 border-b border-gray-100">
+      <div class="w-8 h-8 bg-indigo-600 rounded-lg flex items-center justify-center">
+        <i class="fas fa-users text-white text-sm"></i>
+      </div>
+      <span class="font-bold text-xl tracking-tight">FlowCRM</span>
+    </div>
+    
+    <nav class="flex-1 px-4 py-6 space-y-1">
+      <a href="index.html" class="flex items-center gap-3 px-3 py-2.5 text-sm font-medium rounded-lg bg-indigo-50 text-indigo-700">
+        <i class="fas fa-th-large w-5"></i> Dashboard
+      </a>
+      <a href="contacts.html" class="flex items-center gap-3 px-3 py-2.5 text-sm font-medium rounded-lg text-gray-600 hover:bg-gray-100 transition">
+        <i class="fas fa-address-book w-5"></i> Contacts
+      </a>
+      <a href="deals.html" class="flex items-center gap-3 px-3 py-2.5 text-sm font-medium rounded-lg text-gray-600 hover:bg-gray-100 transition">
+        <i class="fas fa-chart-pie w-5"></i> Deals
+      </a>
+      <a href="tasks.html" class="flex items-center gap-3 px-3 py-2.5 text-sm font-medium rounded-lg text-gray-600 hover:bg-gray-100 transition">
+        <i class="fas fa-tasks w-5"></i> Tasks
+      </a>
+      <a href="reports.html" class="flex items-center gap-3 px-3 py-2.5 text-sm font-medium rounded-lg text-gray-600 hover:bg-gray-100 transition">
+        <i class="fas fa-chart-line w-5"></i> Reports
+      </a>
+    </nav>
+
+    <div class="p-4 border-t border-gray-100">
+      <div class="flex items-center gap-3">
+        <img src="https://ui-avatars.com/api/?name=Alex+Chen&background=6366f1&color=fff&bold=true" alt="Avatar" class="w-10 h-10 rounded-full">
+        <div class="flex-1 min-w-0">
+          <p class="text-sm font-semibold truncate">Alex Chen</p>
+          <p class="text-xs text-gray-500 truncate">Sales Manager</p>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="flex-1 overflow-y-auto">
+    <header class="bg-white border-b border-gray-200 px-8 py-4 flex items-center justify-between">
+      <div>
+        <h1 class="text-2xl font-bold text-gray-800">Dashboard</h1>
+        <p class="text-sm text-gray-500 mt-0.5">Welcome back, Alex! Here's your overview.</p>
+      </div>
+      <div class="flex items-center gap-4">
+        <div class="relative">
+          <i class="fas fa-search absolute left-3 top-1/2 -translate-y-1/2 text-gray-400 text-sm"></i>
+          <input type="text" placeholder="Search..." class="pl-10 pr-4 py-2 w-64 bg-gray-50 border border-gray-200 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500">
+        </div>
+        <button class="relative p-2 text-gray-500 hover:text-gray-700">
+          <i class="fas fa-bell text-xl"></i>
+          <span class="absolute top-1 right-1 w-2 h-2 bg-red-500 rounded-full"></span>
+        </button>
+      </div>
+    </header>
+
+    <div class="px-8 py-6 space-y-6">
+      <!-- Stats Cards -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+        <div class="stat-card bg-white p-6 rounded-xl border border-gray-100 shadow-sm">
+          <div class="flex items-center justify-between mb-3">
+            <span class="text-sm font-medium text-gray-500">Total Revenue</span>
+            <span class="p-2 bg-indigo-50 rounded-lg text-indigo-600"><i class="fas fa-dollar-sign"></i></span>
+          </div>
+          <div class="flex items-baseline gap-1">
+            <span class="text-3xl font-bold">$48,294</span>
+            <span class="text-sm font-medium text-green-600 bg-green-50 px-1.5 py-0.5 rounded">+12.5%</span>
+          </div>
+          <p class="text-xs text-gray-400 mt-2">vs previous month</p>
+        </div>
+        <div class="stat-card bg-white p-6 rounded-xl border border-gray-100 shadow-sm">
+          <div class="flex items-center justify-between mb-3">
+            <span class="text-sm font-medium text-gray-500">Active Customers</span>
+            <span class="p-2 bg-blue-50 rounded-lg text-blue-600"><i class="fas fa-user-check"></i></span>
+          </div>
+          <div class="flex items-baseline gap-1">
+            <span class="text-3xl font-bold">1,429</span>
+            <span class="text-sm font-medium text-green-600 bg-green-50 px-1.5 py-0.5 rounded">+23</span>
+          </div>
+          <p class="text-xs text-gray-400 mt-2">New this week</p>
+        </div>
+        <div class="stat-card bg-white p-6 rounded-xl border border-gray-100 shadow-sm">
+          <div class="flex items-center justify-between mb-3">
+            <span class="text-sm font-medium text-gray-500">Deals Won</span>
+            <span class="p-2 bg-emerald-50 rounded-lg text-emerald-600"><i class="fas fa-trophy"></i></span>
+          </div>
+          <div class="flex items-baseline gap-1">
+            <span class="text-3xl font-bold">47</span>
+            <span class="text-sm font-medium text-green-600 bg-green-50 px-1.5 py-0.5 rounded">+8</span>
+          </div>
+          <div class="w-full bg-gray-100 h-1.5 rounded-full mt-3">
+            <div class="bg-emerald-500 h-1.5 rounded-full" style="width: 78%"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Recent Activity -->
+      <div class="bg-white rounded-xl border border-gray-100 shadow-sm p-6">
+        <h3 class="font-semibold text-gray-800 mb-4">Recent Activity</h3>
+        <div class="space-y-3">
+          <div class="flex items-center gap-3 text-sm">
+            <i class="fas fa-user-plus text-green-500"></i>
+            <span>New contact <strong>Priya Sharma</strong> added</span>
+            <span class="text-gray-400 text-xs ml-auto">2 hours ago</span>
+          </div>
+          <div class="flex items-center gap-3 text-sm">
+            <i class="fas fa-chart-line text-blue-500"></i>
+            <span>Deal <strong>$12,500</strong> moved to Negotiation</span>
+            <span class="text-gray-400 text-xs ml-auto">5 hours ago</span>
+          </div>
+          <div class="flex items-center gap-3 text-sm">
+            <i class="fas fa-check-circle text-purple-500"></i>
+            <span>Task <strong>"Call with client"</strong> completed</span>
+            <span class="text-gray-400 text-xs ml-auto">Yesterday</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>
+</body>
+</html>
